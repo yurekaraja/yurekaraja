@@ -1,187 +1,79 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ============== TECH STACK ============== -->
 
-<div align="center">
+<h2 align="center">⚡ TECH STACK & TOOLKIT</h2>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:090E2B,50:4527A0,100:1565C0&text=YUREKA%20RAJA&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING&descAlignY=65&descSize=16" width="100%" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Data+Science+Student;Aspiring+AI%2FML+Developer;Exploring+Data+Science+%26+Machine+Learning;Building+My+Future+With+Code" alt="Typing introduction" />
-
-<br/><br/>
-
-<a href="https://github.com/yurekaraja">
-<img src="https://img.shields.io/badge/GitHub-yurekaraja-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://linkedin.com/in/yureka-raja-3880a037a">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+<p align="center">
+  <i>Technologies I use and explore to build intelligent solutions.</i>
+</p>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=yurekaraja&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" />
+<h3 align="center">💻 Programming Languages</h3>
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java&theme=dark" height="65" />
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
-<!-- ================= ABOUT ME ================= -->
+<br/>
 
-<h2 align="center">✦ ABOUT ME ✦</h2>
+<h3 align="center">📊 Data Science & Machine Learning</h3>
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" height="65" />
+</p>
 
-### Hello, I'm Yureka Raja! 👋
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine_Learning-8B5CF6?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
 
-🎓 B.Tech – Artificial Intelligence & Data Science  
-🏛️ Sri Manakula Vinayagar Engineering College
+<br/>
 
-I am an enthusiastic AI & Data Science student passionate about transforming ideas into intelligent solutions through programming, data analysis and machine learning.
+<h3 align="center">🌐 Web Development</h3>
 
-I enjoy exploring new technologies, solving programming problems and continuously improving my technical skills.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" height="65" />
+</p>
 
-**My goal is to grow as an AI/ML developer and build meaningful technology solutions.**
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
 
-</div>
+<br/>
 
----
+<h3 align="center">🛠️ Development Tools & Environment</h3>
 
-<!-- ================= TECH STACK ================= -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter&theme=dark" height="65" />
+</p>
 
-<h2 align="center">⚡ TECHNOLOGIES & TOOLS</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
 
-<h3 align="center">Programming Languages</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java" />
-
-</div>
-
-<h3 align="center">Data Science & Machine Learning</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Machine%20Learning-8B5CF6?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-
-</div>
-
-<h3 align="center">Web Technologies</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css" />
-
-</div>
-
-<h3 align="center">Developer Tools</h3>
+<br/>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/FOCUS-Data%20Science-6366F1?style=flat-square" />
+<img src="https://img.shields.io/badge/FOCUS-Machine%20Learning-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20Applications-2563EB?style=flat-square" />
 
 </div>
 
----
+<!-- ============== END TECH STACK ============== -->
 
-<!-- ================= ACHIEVEMENT ================= -->
-
-<h2 align="center">🏆 ACHIEVEMENTS</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/🏆_FIRST_PRIZE-MATH_CODE_DEBUGGING-FFD700?style=for-the-badge&labelColor=172554" />
-
-<br/><br/>
-
-### First Prize – Math Code Debugging
-
-Recognized for achieving First Prize in the Math Code Debugging competition.
-
-**A milestone that motivates me to keep learning, solving and building!**
-
-</div>
-
----
-
-<!-- ================= CURRENTLY LEARNING ================= -->
-
-<h2 align="center">📚 CURRENTLY EXPLORING</h2>
-
-<div align="center">
-
-| Area | Focus |
-|:---:|:---|
-| 🐍 Python | Problem-solving and programming |
-| 📊 Data Science | Data analysis and processing |
-| 🤖 Machine Learning | ML concepts and algorithms |
-| 🧠 Artificial Intelligence | Exploring AI applications |
-
-</div>
-
----
-
-<!-- ================= GITHUB STATS ================= -->
-
-<h2 align="center">📊 GITHUB STATISTICS</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yurekaraja&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=FFFFFF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yurekaraja&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=yurekaraja&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=60A5FA&currStreakLabel=A78BFA" />
-
-</div>
-
----
-
-<!-- ================= CONTRIBUTIONS ================= -->
-
-<h2 align="center">🐍 CONTRIBUTION JOURNEY</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yurekaraja&bg_color=0D1117&color=A78BFA&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<!-- ================= CONNECT ================= -->
-
-<h2 align="center">🌐 LET'S CONNECT</h2>
-
-<div align="center">
-
-<a href="https://github.com/yurekaraja">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://linkedin.com/in/yureka-raja-3880a037a">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-### 💜 Thanks for visiting my profile!
-
-*Learning today. Building tomorrow. Innovating with AI.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4527A0,50:312E81,100:090E2B&height=120&section=footer" width="100%" />
-
-</div>
 
 
