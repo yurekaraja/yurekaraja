@@ -1,78 +1,65 @@
-👋 Hi, I'm Yureka Raja
+<!-- ANIMATED HEADER --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Yureka%20Raja&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Student&descAlignY=55&descSize=20" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+AI%2FML+Developer;Exploring+Data+Science;Python+%7C+Java+%7C+SQL;Turning+Ideas+Into+Code!" /></div>---
 
-AI & Data Science Student | Aspiring AI/ML Developer
+👩‍💻 About Me
 
-🎓 B.Tech Artificial Intelligence & Data Science student at Sri Manakula Vinayagar Engineering College.
+<img align="right" alt="Coding animation" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>🎓 B.Tech – Artificial Intelligence & Data Science
+🏫 Sri Manakula Vinayagar Engineering College
+🏆 First Prize – Math Code Debugging
+💡 Interested in AI, ML & Data Science
+🌱 Learning and building new things every day
+🤝 Open to learning and collaboration
 
-I'm passionate about exploring how technology, data, and intelligent systems can solve real-world problems. I enjoy learning through coding, experimenting with new tools, and building my skills one project at a time.
+<br clear="right"/>---
 
----
+🛠️ Tech Stack
 
-🚀 About Me
+<div align="center">👩‍💻 Programming
 
-- 🎓 Pursuing B.Tech in Artificial Intelligence & Data Science
-- 🐍 Practicing Python and Java programming
-- 📊 Exploring Data Science and Machine Learning
-- 🌐 Learning frontend development and database concepts
-- 🏆 1st Prize – Math Code Debugging
-- 🌱 Always curious to learn, build, and improve
+<img src="https://skillicons.dev/icons?i=python,java,mysql" />📊 Data Science & AI
 
-💻 Technical Skills
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />🌐 Web Development
 
-Programming
+<img src="https://skillicons.dev/icons?i=html,css" />⚙️ Tools
 
-- Python
-- Java
-- SQL
-
-Data Science
-
-- NumPy
-- Pandas
-- Machine Learning fundamentals
-
-Web Development
-
-- HTML
-- CSS
-
-Tools
-
-- Git
-- GitHub
-- Jupyter Notebook
-- VS Code
-
-🧠 Currently Learning
-
-- Python problem-solving
-- Data handling and preprocessing
-- Machine Learning algorithms
-- Frontend development
-- Building practical AI-based applications
+<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" /></div>---
 
 🏆 Achievements
 
-- 🥇 First Prize in Math Code Debugging
+<div align="center"><img src="https://img.shields.io/badge/🥇%20FIRST%20PRIZE-Math%20Code%20Debugging-FFD700?style=for-the-badge&labelColor=24292e"/></div>---
 
-📌 Projects
+🚀 What I'm Learning
 
-I'm working towards building practical projects in Python, Data Science, AI/ML, and Web Development.
+<div align="center">💻 Area| 🌱 Focus
+Python| Problem Solving
+Data Science| Data Handling & Preprocessing
+Machine Learning| ML Algorithms
+Web Development| HTML & CSS
+AI| AI-powered Applications
 
-Check my repositories for my learning journey and upcoming projects.
+</div>---
 
-📈 GitHub Statistics
+📂 Featured Projects
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=yurekaraja&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yurekaraja&layout=compact&theme=tokyonight&hide_border=true" />
-</p>🤝 Let's Connect
+<div align="center">🔭 My project portfolio is growing!
 
-- 💼 "LinkedIn" (https://linkedin.com/in/yureka-raja-3880a037a)
-- 🐙 "GitHub" (https://github.com/yurekaraja)
+I'm working towards building practical projects in Python, Data Science and AI/ML.
 
----
+</div>---
 
-<p align="center">
-  <i>"Learning today, building tomorrow."</i>
-</p>
+📊 GitHub Analytics
+
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=yurekaraja&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yurekaraja&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" /><img width="70%" src="https://streak-stats.demolab.com?user=yurekaraja&theme=tokyonight&hide_border=true&border_radius=12" /><img src="https://github-profile-trophy.vercel.app/?username=yurekaraja&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/></div>---
+
+🌐 Let's Connect
+
+<div align="center"><a href="https://linkedin.com/in/yureka-raja-3880a037a">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a><a href="https://github.com/yurekaraja">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a><br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=yurekaraja&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge"/></div>---
+
+<div align="center">✨ "Dream. Learn. Build. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/></div>
