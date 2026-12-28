@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=38&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&height=75&lines=YUREKA+RAJA" alt="Yureka Raja"/>
 
@@ -6,15 +7,16 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DATA%20SCIENCE-0891B2?style=for-the-badge" />
-<img src="https://komarev.com/ghpvc/?username=yurekaraja&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" />
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DATA%20SCIENCE-0891B2?style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=yurekaraja&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"/>
 
 <br/><br/>
 
 <a href="https://github.com/yurekaraja">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://linkedin.com/in/yureka-raja-3880a037a">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -35,27 +37,13 @@ Sri Manakula Vinayagar Engineering College
 
 </div>
 
-I'm passionate about technology, programming and exploring the world of Artificial Intelligence. I enjoy solving coding problems, learning new concepts and developing my technical skills.
+I'm passionate about technology, programming and exploring how Artificial Intelligence can solve real-world problems.
 
-<table>
-<tr>
-<td align="center" width="33%">
-<h2>🎓</h2>
-<b>Education</b><br/>
-AI & Data Science
-</td>
-<td align="center" width="33%">
-<h2>🏆</h2>
-<b>Achievement</b><br/>
-First Prize<br/>Math Code Debugging
-</td>
-<td align="center" width="33%">
-<h2>🚀</h2>
-<b>Goal</b><br/>
-Building AI skills
-</td>
-</tr>
-</table>
+- 🎓 AI & Data Science Student
+- 🏆 First Prize – Math Code Debugging
+- 💻 Interested in Python, Data Science and Machine Learning
+- 🌱 Improving my programming and data skills
+- 🚀 Learning through practice and projects
 
 ---
 
@@ -65,9 +53,7 @@ Building AI skills
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,java&theme=dark"/>
 
 ### 📊 Data Science & Machine Learning
 
@@ -75,20 +61,15 @@ Building AI skills
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 
-<br/><br/>
-
 ### 🌐 Web Development
 
 <img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
-
-<br/><br/>
 
 ### ⚙️ Tools & Environment
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda&theme=dark"/>
 
-<br/>
-<img src="https://img.shields.io/badge/Jupyter- F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 
 </div>
 
@@ -115,16 +96,19 @@ Building AI skills
 <b>Python</b><br/>
 <sub>Problem Solving</sub>
 </td>
+
 <td align="center" width="25%">
 <h2>📊</h2>
 <b>Data Science</b><br/>
 <sub>Data Processing</sub>
 </td>
+
 <td align="center" width="25%">
 <h2>🤖</h2>
 <b>Machine Learning</b><br/>
 <sub>Core Algorithms</sub>
 </td>
+
 <td align="center" width="25%">
 <h2>✨</h2>
 <b>AI Applications</b><br/>
@@ -139,11 +123,9 @@ Building AI skills
 
 <div align="center">
 
-### Ideas into Innovation 💡
+### 💡 Ideas into Innovation
 
 I'm continuously developing my skills through coding practice and learning.
-
-My portfolio will showcase practical projects in:
 
 **Python · Data Science · Machine Learning · Artificial Intelligence**
 
@@ -155,11 +137,55 @@ My portfolio will showcase practical projects in:
 
 ---
 
-<h2 align="center">✦ GITHUB ACTIVITY ✦</h2>
+<h2 align="center">✦ GITHUB STATISTICS ✦</h2>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yurekaraja&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6" width="75%" alt="GitHub contribution streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=yurekaraja&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=E5E7EB" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yurekaraja&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" width="49%"/>
+
+</div>
+
+---
+
+<h2 align="center">🔥 GITHUB CONTRIBUTION STREAK</h2>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=yurekaraja&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6" width="85%"/>
+
+</div>
+
+---
+
+<h2 align="center">📈 CONTRIBUTION ACTIVITY GRAPH</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yurekaraja&bg_color=0D1117&color=C4B5FD&line=22D3EE&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+<h2 align="center">🏆 GITHUB TROPHIES</h2>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=yurekaraja&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%"/>
+
+</div>
+
+---
+
+<h2 align="center">🐍 MY CONTRIBUTION SNAKE</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/yurekaraja/yurekaraja/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+
+**Every contribution is a step forward! 🌱**
 
 </div>
 
@@ -181,6 +207,7 @@ My portfolio will showcase practical projects in:
 
 ### 💜 THANK YOU FOR VISITING!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&height=40&lines=Learning+%E2%80%A2+Coding+%E2%80%A2+Creating;Dream+Big.+Build+Smart." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&height=40&lines=Learning+%E2%80%A2+Coding+%E2%80%A2+Creating;Dream+Big.+Build+Smart."/>
 
 </div>
+
